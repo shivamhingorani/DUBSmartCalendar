@@ -1,0 +1,9 @@
+.DS_Store
+.vscode/
+
+credentials.json
+tokens/
+*.json
+!package.json
+!package-lock.json
+node_modules/
